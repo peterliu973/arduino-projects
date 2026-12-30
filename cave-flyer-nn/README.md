@@ -6,6 +6,8 @@ The network trains on the Uno itself while you fly. It has 37 weights, takes up 
 
 I built it with the HERO board (Uno compatible) and parts from the 30 Days Lost in Space kit. I made it with Claude in one evening, after dinner. It was the end of December, so the built-in tune is Auld Lang Syne, for the new year.
 
+The full story is on Medium: [I gave up Netflix for one night and taught an Arduino to fly](https://medium.com/@pliu27/i-gave-up-netflix-for-one-night-and-taught-an-arduino-to-fly-b52c9ae6154c).
+
 ## Before and after training
 
 These are results from three runs of the Auld Lang Syne cave, which has 110 gates.
