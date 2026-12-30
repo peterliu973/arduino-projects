@@ -14,6 +14,7 @@ These are results from three runs of the Auld Lang Syne cave, which has 110 gate
 | --- | --- | --- |
 | <img src="untrained.png" alt="Results screen: 68 of 110 gates" width="250"> | <img src="training.png" alt="Results screen: 91 of 110 gates" width="250"> | <img src="trained.png" alt="Results screen: 110 of 110 gates" width="250"> |
 | 68 gates, best streak 15 | 91 gates, best streak 25 | 110 gates, best streak 110 |
+| [Watch the untrained run](https://youtu.be/PiwG0t92ZZM) | [Watch the training run](https://youtu.be/zQOFenQh5ac) | [Watch the trained run](https://youtu.be/k4JVx-6uTFk) |
 
 After a run you fly yourself, the results screen also shows how far the network's guesses were from your ship, as a recent average in pixels. In the middle photo it was 4.
 
